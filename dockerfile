@@ -1,0 +1,3 @@
+FROM ngrok/ngrok:latest
+ENV NGROK_AUTHTOKEN=3DOxF1nl3EKxnZLyo4qWlK8ppDF_24KfHbMGxvJYZkDnCKiTK
+ENTRYPOINT ["ngrok", "tcp", "27015"]
